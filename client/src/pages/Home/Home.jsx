@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 
 import "./Home.css";
+import TourGuide from "../../features/tour-guide/components/TourGuide";
 
 import ExperienceSection from "./components/ExperienceSection";
 import HowItWorks from "./components/HowItWorks";
@@ -118,6 +119,8 @@ const Home = () => {
 
     return (
         <>
+            <TourGuide />
+
             <main className="home-page">
 
                 {/* ========================================

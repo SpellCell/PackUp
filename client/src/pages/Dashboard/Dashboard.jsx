@@ -14,6 +14,7 @@ import {
 
 import AppLayout from "../../components/layout/AppLayout";
 import { useAuth } from "../../context/AuthContext";
+import TourGuide from "../../features/tour-guide/components/TourGuide";
 
 import DashboardHeader from "../../components/dashboard/DashboardHeader";
 import StatCard from "../../components/dashboard/StatCard";
@@ -67,6 +68,8 @@ const Dashboard = () => {
     if (loading) {
         return (
             <AppLayout>
+                <TourGuide />
+
                 <div className="flex min-h-[65vh] items-center justify-center">
                     <motion.div
                         animate={{
@@ -92,6 +95,8 @@ const Dashboard = () => {
 
     return (
         <AppLayout>
+            <TourGuide />
+
             <div className="relative mx-auto w-full max-w-[1500px] overflow-hidden pb-12">
 
                 {/* Background travel doodles */}
