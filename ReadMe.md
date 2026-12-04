@@ -260,3 +260,11 @@ B.Tech CSE Student
 GLA University
 
 India
+
+---
+
+# 🔄 Project Maintenance
+
+PackUP is continuously maintained and improved to enhance its functionality, reliability, and user experience.
+
+Project documentation is updated alongside development changes to keep the repository organized and easy to understand.
