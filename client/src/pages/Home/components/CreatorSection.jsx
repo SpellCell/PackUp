@@ -10,30 +10,11 @@ import {
 } from "lucide-react";
 
 const creators = [
-    {
-        name: "Vipul Raj",
-        role: "CO-FOUNDER & CREATOR",
-        image: "/vipul.jpg",
-        number: "01",
-        social: {
-            github: "#",
-            linkedin: "#",
-            instagram:
-                "https://www.instagram.com/vipul.raaaj?stkn=MTQ3cmRyOHdkemJmbg=="
-        }
-    },
-    {
-        name: "Keshav Singh",
-        role: "CO-FOUNDER & CREATOR",
-        image: "/keshav.jpg",
-        number: "02",
-        social: {
-            github: "#",
-            linkedin: "#",
-            instagram:
-                "https://www.instagram.com/keshavvv15?stkn=dzJwemptYTZqb3Fn"
-        }
-    }
+    { name: "Vipul Raj", role: "TEAM MEMBER", image: "/vipul.jpg", number: "01", social: { github: "#", linkedin: "#", instagram: "https://www.instagram.com/vipul.raaaj?stkn=MTQ3cmRyOHdkemJmbg==" } },
+    { name: "Harsh", role: "TEAM MEMBER", image: null, number: "02", social: { github: "#", linkedin: "#", instagram: "#" } },
+    { name: "Palvi", role: "TEAM MEMBER", image: null, number: "03", social: { github: "#", linkedin: "#", instagram: "#" } },
+    { name: "Kriti", role: "TEAM MEMBER", image: null, number: "04", social: { github: "#", linkedin: "#", instagram: "#" } },
+    { name: "Lakhan", role: "TEAM MEMBER", image: null, number: "05", social: { github: "#", linkedin: "#", instagram: "#" } }
 ];
 
 const CreatorSection = () => {
@@ -138,41 +119,30 @@ const CreatorSection = () => {
 
                             <AnimatePresence mode="wait">
 
+                                {currentCreator.image ? (
                                 <motion.img
-                                    key={
-                                        currentCreator.image
-                                    }
-                                    src={
-                                        currentCreator.image
-                                    }
-                                    alt={
-                                        currentCreator.name
-                                    }
-                                    initial={{
-                                        opacity: 0,
-                                        scale: 1.06
-                                    }}
-                                    animate={{
-                                        opacity: 1,
-                                        scale: 1
-                                    }}
-                                    exit={{
-                                        opacity: 0,
-                                        scale: 1.02
-                                    }}
-                                    transition={{
-                                        duration: 0.8,
-                                        ease: "easeInOut"
-                                    }}
-                                    style={{
-                                        position:
-                                            "absolute",
-                                        inset: 0,
-                                        width: "100%",
-                                        height: "100%",
-                                        objectFit: "cover"
-                                    }}
+                                    key={currentCreator.image}
+                                    src={currentCreator.image}
+                                    alt={currentCreator.name}
+                                    initial={{ opacity: 0, scale: 1.06 }}
+                                    animate={{ opacity: 1, scale: 1 }}
+                                    exit={{ opacity: 0, scale: 1.02 }}
+                                    transition={{ duration: 0.8, ease: "easeInOut" }}
+                                    style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
                                 />
+                                ) : (
+                                    <motion.div
+                                        key={currentCreator.name}
+                                        initial={{ opacity: 0, scale: 1.06 }}
+                                        animate={{ opacity: 1, scale: 1 }}
+                                        exit={{ opacity: 0, scale: 1.02 }}
+                                        transition={{ duration: 0.8, ease: "easeInOut" }}
+                                        style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "12px", color: "rgba(255,255,255,0.8)", background: "radial-gradient(circle at 50% 35%, rgba(170,164,255,0.22), rgba(18,18,28,0.96) 68%)" }}
+                                    >
+                                        <span style={{ width: "112px", height: "112px", display: "grid", placeItems: "center", borderRadius: "50%", border: "1px solid rgba(194,188,255,0.4)", background: "rgba(194,188,255,0.1)", color: "#c2bcff", fontSize: "42px", fontWeight: 600 }}>{currentCreator.name.charAt(0)}</span>
+                                        <span style={{ fontSize: "12px", letterSpacing: "2px", color: "rgba(255,255,255,0.5)" }}>PHOTO COMING SOON</span>
+                                    </motion.div>
+                                )}
 
                             </AnimatePresence>
 
@@ -299,7 +269,7 @@ const CreatorSection = () => {
                                     }}
                                 >
                                     {" / "}
-                                    02
+                                    05
                                 </span>
                             </div>
 
@@ -479,7 +449,7 @@ const CreatorSection = () => {
                     >
 
                         <span className="creator-role">
-                            FOUNDERS & CREATORS
+                            MEET THE TEAM
                         </span>
 
                         <h3>
@@ -500,7 +470,7 @@ const CreatorSection = () => {
                                         "-3px"
                                 }}
                             >
-                                Vipul Raj
+                                Five minds.
                             </span>
 
                             <span
@@ -521,14 +491,14 @@ const CreatorSection = () => {
                                         "-2px"
                                 }}
                             >
-                                & Keshav Singh
+                                One journey.
                             </span>
 
                         </h3>
 
                         <p className="creator-lead">
-                            PackUP was built by two
-                            travellers who wanted to
+                            PackUP is built by five
+                            team members who want to
                             make travelling with
                             friends feel easier,
                             more connected and more
