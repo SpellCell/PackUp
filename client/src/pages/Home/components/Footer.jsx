@@ -103,13 +103,11 @@ const Footer = () => {
                                 CREATORS
                             </span>
 
-                            <a href="#creator">
-                                Vipul Raj
-                            </a>
-
-                            <a href="#creator">
-                                Keshav Singh
-                            </a>
+                            <a href="#creator">Vipul Raj</a>
+                            <a href="#creator">Harsh</a>
+                            <a href="#creator">Palvi</a>
+                            <a href="#creator">Kriti</a>
+                            <a href="#creator">Lakhan</a>
 
                         </div>
 
@@ -170,21 +168,6 @@ const Footer = () => {
 
                             <span>
                                 Vipul
-                            </span>
-                        </a>
-
-                        <a
-                            href="https://www.instagram.com/keshavvv15?stkn=dzJwemptYTZqb3Fn"
-                            target="_blank"
-                            rel="noreferrer"
-                            aria-label="Keshav Singh Instagram"
-                        >
-                            <span>
-                                IG
-                            </span>
-
-                            <span>
-                                Keshav
                             </span>
                         </a>
 
